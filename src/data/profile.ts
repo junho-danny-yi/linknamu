@@ -3,16 +3,18 @@ export type LinkItem = {
   id: string;
   label: string;
   url: string;
+  emoji: string;
 };
 
 export const profile = {
   name: 'Junho "Danny" Yi',
-  bio: "세계 최강 바이브 코더",
-  imageSrc: "/profile-placeholder.svg",
+  bio: "Psychiatrist | Bioinformatics and Computational Biologist | AI Platform Development",
+  imageSrc: "https://placehold.co/224x224/orange/white/png",
 };
 
 export const links: LinkItem[] = [
-  { id: "github", label: "GitHub", url: "https://github.com" },
-  { id: "linkedin", label: "LinkedIn", url: "https://www.linkedin.com" },
-  { id: "blog", label: "Blog", url: "https://example.com" },
+  { id: "github", label: "GitHub", url: "https://github.com/junho-danny-yi", emoji: "🐙" },
+  // TODO: 인스타그램 계정 주소로 교체
+  { id: "instagram", label: "Instagram", url: "https://www.instagram.com", emoji: "📸" },
+  { id: "email", label: "Email", url: "mailto:junho.d.yi@gmail.com", emoji: "✉️" },
 ];
